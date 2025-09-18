@@ -1,0 +1,16 @@
+:root {
+  --background-main: #eeeff1;
+  --accent-color: #34547a;
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-main: #727272;
+}
+
+a:hover {
+  color: var(--accent-color);
+}
+
+.button:hover {
+  border: 2px solid var(--accent-color);
+  color: var(--color-black);
+}

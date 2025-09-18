@@ -1,0 +1,39 @@
+@import 'global/normalize';
+@import 'global/variables';
+@import 'global/mixins';
+@import 'global/common';
+@import 'global/header';
+@import 'navigation';
+@import 'herro';
+@import 'projects';
+@import 'adaptation';
+
+
+
+
+
+
+
+.image-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 50%;
+  max-height: 50%;
+  margin-left: 135px;
+}
+
+.image-container img:last-child { 
+  position: absolute;
+  max-width: 50%;
+  max-height: 50%;
+}
+
+
+.footer-box {
+  background-color: var(--accent-color);
+  padding-top: 100px auto;
+  padding-bottom: 100px;
+}
+

@@ -1,0 +1,78 @@
+@media screen and (max-width: 1160px) {
+  .container {
+    padding-left: calc(50vw - 450px);
+    padding-right: calc(50vw - 450px);
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .container {
+    padding-left: calc(50vw - 500px);
+    padding-right: calc(50vw - 500px);
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .container {
+    padding-left: calc(50vw - 350px);
+    padding-right: calc(50vw - 350px);
+  }
+
+  .image-container {
+    scale: 60%;
+    margin-left: 135px;
+  }
+  .image-container img:last-child {
+    position: absolute;
+    max-width: 50%;
+    max-height: 50%;
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .container {
+    padding-left: calc(50vw - 200px);
+    padding-right: calc(50vw - 200px);
+  }
+
+  .image-container {
+    scale: 35%;
+    margin-left: 135px;
+  }
+  .image-container img:last-child {
+    position: absolute;
+    max-width: 50%;
+    max-height: 50%;
+  }
+}
+
+@media screen and (max-width: 390px) {
+  .container {
+    padding-left: calc(50vw - 185px);
+    padding-right: calc(50vw - 185px);
+  }
+
+  .header {
+    padding-left: 10px;
+  }
+
+  .section-herro--wrapper {
+    max-width: 340px;
+    padding-left: 10px;
+  }
+
+  .section-herro--wrapp1 {
+    max-width: 340px;
+  }
+
+  .image-container {
+    scale: 30%;
+    
+  }
+
+  .image-container img:last-child {
+    position: absolute;
+    max-width: 50%;
+    max-height: 50%;
+  }
+}

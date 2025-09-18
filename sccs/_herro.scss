@@ -1,0 +1,85 @@
+.section-herro {
+  background-color: var(--background-main);
+  padding-top: 142px;
+  padding-bottom: 142px;
+
+
+&--wrapper {
+  max-width: 540px;
+}
+
+&__title {
+  font-size: 48px;
+  margin-bottom: 60px;
+}
+
+&__desc {
+  color: var(--color-main);
+  margin-bottom: 65px;
+}
+
+&__link {
+  @include accent-color($bg-color: red);
+  max-width: 225px;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: var(--color-white);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+&__link1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+&--1 {
+  background-color: var(--background-main);
+  padding-top: 112px;
+  padding-bottom: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+&--2 {
+  background-color: var(--background-main);
+  padding-top: 100px;
+  padding-bottom: 57px;
+}
+
+&--wrapp1 {
+  max-width: 540px;
+}
+
+&__title1 {
+  font-size: 32px;
+  margin-bottom: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+&__title2 {
+  font-size: 32px;
+  margin-bottom: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+&__desc1 {
+  color: var(--color-main);
+  margin-bottom: 50px;
+  text-align: center;
+}
+
+&__desc2 {
+  margin-bottom: 65px;
+}
+}

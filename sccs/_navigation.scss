@@ -1,0 +1,16 @@
+.navigation__list {
+  list-style: none;
+  padding: 0;
+}
+
+.navigation_item {
+  display: inline-block;
+  margin-right: 46px;
+}
+
+.navigation__link {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: var(--color-black);
+  letter-spacing: 0.1em;
+}

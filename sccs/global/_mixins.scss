@@ -1,0 +1,13 @@
+@mixin responsive($breakpoint) {
+  @media (max-width: $breakpoint) {
+    @content;
+  }
+}
+
+@mixin accent-color(
+    $bg-color: var(--accent-color), 
+    $color-text: var(--color-white)
+){
+  background-color: $bg-color;
+  color: $color-text;
+}
